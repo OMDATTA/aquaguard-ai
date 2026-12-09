@@ -1,0 +1,11 @@
+[
+  "tests/test_api.py::test_analyze_endpoint_returns_quality_and_flow_results",
+  "tests/test_api.py::test_health_endpoint",
+  "tests/test_api.py::test_root_serves_dashboard",
+  "tests/test_api.py::test_telemetry_accepts_esp32_unix_timestamp",
+  "tests/test_api.py::test_telemetry_endpoint_accepts_reading_without_database",
+  "tests/test_api.py::test_telemetry_endpoint_checks_optional_device_token",
+  "tests/test_engine.py::test_demo_history_has_expected_sensor_columns",
+  "tests/test_engine.py::test_demo_model_returns_bounded_risk_probability",
+  "tests/test_engine.py::test_leak_detector_flags_simulated_flow_imbalance"
+]
