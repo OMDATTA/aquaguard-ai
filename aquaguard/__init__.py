@@ -1,0 +1,1 @@
+"""AquaGuard AI application package."""
