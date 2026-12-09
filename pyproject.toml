@@ -1,0 +1,5 @@
+[tool.vercel.scripts]
+build = "python build_frontend.py"
+
+[tool.vercel.fastapi.static]
+cdn = true
